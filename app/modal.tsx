@@ -1,5 +1,6 @@
+import "@/theme/unistyles";
 import { Link } from 'expo-router';
-import { StyleSheet } from 'react-native';
+import { StyleSheet } from 'react-native-safe-area-context';
 
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
